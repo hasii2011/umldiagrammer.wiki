@@ -1,3 +1,3 @@
-![UML DiagrammerLoog Logo](images/pyut-logo.png)
+![UML DiagrammerLoog Logo](images/umldiagrammer-logo.png)
 
 Welcome to the UML iagrammer wiki!
