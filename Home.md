@@ -6,7 +6,7 @@ Welcome to the UML iagrammer wiki!
 
 ## Release Notes
 
-[Release 0.4.0](./release-notes/ReleaseNotes-0.4.0.md)
+[Release 0.4.0](ReleaseNotes-0.4.0)
 
-[Release 0.4.2](./release-notes/ReleaseNotes-0.4.2.md)
+[Release 0.4.2](ReleaseNotes-0.4.2)
 
