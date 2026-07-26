@@ -2,6 +2,8 @@
 
 ## High-Level Summary
 
+The big deal for me is this is the first time, I have released any of my applications as Apple Code Signed Disk Images
+
 This is a **stability and correctness release**.  The release addresses broken user interactions, incorrect application states, and visual rendering defects.
 
 ### 1. Keyboard and Input Event Fixes
