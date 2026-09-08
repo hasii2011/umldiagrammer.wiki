@@ -16,6 +16,20 @@ Editing association labels did not cause the project to be marked as dirty. The 
 
 This is a summary of all issues closed for this release.
 
+### umldiagrammer
+
+* [#77](https://github.com/hasii2011/umldiagrammer/issues/77): Test moving and edit of UML association label (bug)
+* [#76](https://github.com/hasii2011/umldiagrammer/issues/76): Update umlshapes version (bug, Dependency Updates)
+* [#75](https://github.com/hasii2011/umldiagrammer/issues/75): UI test found issue with persistence of UMLClass stereotype (bug, UI Tests)
+* [#74](https://github.com/hasii2011/umldiagrammer/issues/74): Update to latest umlshapes (bug)
+* [#73](https://github.com/hasii2011/umldiagrammer/issues/73): Update codeallyadvanced (Refactor, UI Usability)
+* [#72](https://github.com/hasii2011/umldiagrammer/issues/72): Upgrade to lastest wxPython (Dependency Updates)
+* [#69](https://github.com/hasii2011/umldiagrammer/issues/69): About dialog does not display in dark mode (duplicate, UI Usability)
+* [#67](https://github.com/hasii2011/umldiagrammer/issues/67): Exit Handlers not firing (bug)
+* [#61](https://github.com/hasii2011/umldiagrammer/issues/61): Fix About Dialog in Dark Mode (bug)
+* [#52](https://github.com/hasii2011/umldiagrammer/issues/52): Make UI Tests screen resolution independent (UI Tests)
+* [#51](https://github.com/hasii2011/umldiagrammer/issues/51): Add .toolBarPosition and .projectTabPosition to preferences dialog (enhancement, UI Usability)
+
 ### umlmodel
 
 * [#6](https://github.com/hasii2011/umlmodel/issues/6): Stereotype enumeration .toEnum is not complete (bug, enhancement)
@@ -41,3 +55,5 @@ This is a summary of all issues closed for this release.
 ### code-ally-basic
 
 * [#45](https://github.com/hasii2011/code-ally-basic/issues/45): Single Copilot Statement (documentation)
+
+  
