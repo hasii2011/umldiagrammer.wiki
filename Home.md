@@ -14,3 +14,4 @@ Welcome to the UML iagrammer wiki!
 
 [Release 0.5.1](ReleaseNotes-0.5.1)
 
+[Release 0.6.0](ReleaseNotes-0.6.0)
