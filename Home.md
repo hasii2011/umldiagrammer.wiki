@@ -1,6 +1,6 @@
 ![UML DiagrammerLoog Logo](images/umldiagrammer-logo-128x128.png)
 
-Welcome to the UML iagrammer wiki!
+Welcome to the UML diagrammer wiki!
 
 
 
